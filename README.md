@@ -1,6 +1,6 @@
 # Target Strike - Fighting Game
 ### Video Demo: https://www.youtube.com/watch?v=5ZKaEppo4GY
-### Description:
+## Description
     Target Strike is my very first programming project from the CS50P program, and it represents my first attempt at designing a complete game in Python rather than just writing small exercises. It is a terminal-based fighting game where the player must defeat a sequence of enemies by choosing where to attack and defend — head, chest, or legs — with headshots dealing critical damage. The project goes beyond a simple turn-based game by introducing progression, strategy, and replayability through multiple levels, unlockable enemies, and different combat choices.
 
     One of the biggest strengths of this project is that it includes systems that make it feel like a full game rather than a basic script. The player can save progress into generated CSV save files and load that progress later, buy items from a shop, manage an inventory, upgrade stats such as attack, defense, health, and even unlock extra attack or defense options for more advanced battles. I also used the Rich library to improve the visual presentation of the game with colored text, panels, and tables, and I used time delays to control pacing so players can properly read the tutorial, battle outcomes, and menu information before moving forward.
